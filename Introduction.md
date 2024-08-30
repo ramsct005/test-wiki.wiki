@@ -1,5 +1,3 @@
-# Introduction
-
 ## Overview
 Welcome to the **[Your Framework Name]** documentation. This framework is designed to simplify the development of scalable and maintainable web applications. It provides a modular architecture, powerful dependency injection, and easy-to-use decorators to streamline your development process.
 
