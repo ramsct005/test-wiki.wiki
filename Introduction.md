@@ -19,7 +19,7 @@ To install the framework, use your preferred package manager:
 
 ``npm install your-framework` or `yarn add your-framework``
 
-## Basic Setup
+## ## Basic Setup
 
 Create a new TypeScript file and start by importing the core components of the framework:
 
