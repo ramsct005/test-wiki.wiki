@@ -32,5 +32,3 @@ Create a new TypeScript file and start by importing the core components of the f
 ```typescript
 import { FrameworkModule, Service, Controller } from 'your-framework';
 ```
-
----
