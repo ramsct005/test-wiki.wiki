@@ -1,7 +1,3 @@
-Here’s a ready-to-use Markdown content framework for your GitHub Wiki, combining the five-page documentation structure along with the sample TypeScript code.
-
----
-
 # Introduction
 
 ## Overview
